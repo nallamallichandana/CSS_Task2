@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            width:1000px;
+            height:auto;
+            margin:auto;
+        }
+        .banner img{
+            width:1000px;
+            height:200px;
+        }
+        .one{
+            width:330px;
+            height:400px;
+            background-color: blueviolet;
+            float:left;
+        }
+        .two{
+            width:330px;
+            height:400px;
+            background-color: brown;
+            float:left;
+        }
+        .three{
+            width:340px;
+            height:400px;
+            background-color: greenyellow;
+            float:left;
+        }
+        .footer{
+            width:1000px;
+            height:50px;
+            background-color: black;
+            color:white;
+            text-align: center;
+            line-height:50px;
+            clear:both;
+        }
+        @media screen and (max-width:999px){
+        #container{
+            width:100%;
+            height:auto;
+            margin:auto;
+        }
+        .banner img{
+            width:100%;
+        }
+        .one{
+            width:50%;
+            height:200px;
+            background-color: blueviolet;
+            float:left;
+        }
+        .two{
+            width:50%;
+            height:200px;
+            background-color: brown;
+            float:left;
+        }
+        .three{
+            width:100%;
+            height:200px;
+            background-color: greenyellow;
+            clear:both;
+        }
+        .footer{
+            width:100%;
+            height:50px;
+            background-color: black;
+            color:white;
+            text-align: center;
+            line-height:50px;
+            clear:both;
+        }
+        }
+        @media screen and (max-width:600px){
+        .one{
+            width:100%;
+            height:200px;
+            background-color: blueviolet;
+        }
+        .two{
+            width:100%;
+            height:200px;
+            background-color: brown;
+        }
+        .three{
+            width:100%;
+            height:200px;
+            background-color: greenyellow;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="banner">
+            <img src="images/banner2.jpg">
+        </div>
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>
